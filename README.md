@@ -42,6 +42,10 @@ data/
   enfr_estandarizada.csv   hipertensión por provincia, cruda y estandarizada por edad
   micro/                   dataset limpio (salida del ETL): una fila por persona, un archivo por año
   inferencia/              resultado del modelo: 30 inferencias del Actor (casos válidos, faltantes y errores)
+notebooks/                 notebooks de Colab donde se desarrolló el análisis (la versión que corre está en apify/)
+  ENFR_ETL.ipynb           limpieza y armonización de las 4 ediciones
+  ENFR_ETL_y_modelo.ipynb  ETL + entrenamiento y evaluación del modelo
+  ENFR_EDA_estadistica.ipynb  descriptivas, correlación, odds ratio y estandarización por edad
 n8n/
   pipeline_enfr.json       flujo principal: Drive → Actores de Apify (ETL, EDA) → Drive + GitHub → dashboard
   CONTRATO_ACTORES.md      qué recibe y devuelve cada Actor dentro del flujo
